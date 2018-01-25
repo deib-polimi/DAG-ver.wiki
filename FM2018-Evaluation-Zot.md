@@ -1,7 +1,7 @@
 ## TPCH_22_6
 
 ### tpch_22_6n_zot_C16
-| Application | Cores | Deadline | Labeling | Outcome | Verification Time | Max Memory |
+| Application | Cores | Deadline (ms) | Labeling | Outcome | Verification Time (s) | Max Memory (MB) |
 |-------|:-------:|:------:|:--------:|:--------:|:------:|:------:|
 | tpch_22_6n | 16 | 20000 | False | unsat | 59.37 | 130.59 |
 | tpch_22_6n | 16 | 20000 | True | unsat | 27.78 | 73.04 |
@@ -24,7 +24,7 @@
 
 
 ### tpch_22_6n_zot_C32
-| Application | Cores | Deadline | Labeling | Outcome | Verification Time | Max Memory |
+| Application | Cores | Deadline (ms) | Labeling | Outcome | Verification Time (s) | Max Memory (MB) |
 |-------|:-------:|:------:|:--------:|:--------:|:------:|:------:|
 | tpch_22_6n | 32 | 5000 | False | unsat | 9.52 | 82.72 |
 | tpch_22_6n | 32 | 5000 | True | unsat | 2.74 | 45.14 |
@@ -56,7 +56,7 @@
 
 
 ### tpch_22_7n_zot_C16
-| Application | Cores | Deadline | Labeling | Outcome | Verification Time | Max Memory |
+| Application | Cores | Deadline (ms) | Labeling | Outcome | Verification Time (s) | Max Memory (MB) |
 |-------|:-------:|:------:|:--------:|:--------:|:------:|:------:|
 | tpch_22_7n | 16 | 5000 | False | unsat | 18.02 | 125.93 |
 | tpch_22_7n | 16 | 5000 | True | unsat | 4.64 | 68.36 |
@@ -92,7 +92,7 @@
 | tpch_22_7n | 16 | 60000 | True | sat | 3.82 | 70.9 |
 
 ### tpch_22_7n_zot_C32
-| Application | Cores | Deadline | Labeling | Outcome | Verification Time | Max Memory |
+| Application | Cores | Deadline (ms) | Labeling | Outcome | Verification Time (s) | Max Memory (MB) |
 |-------|:-------:|:------:|:--------:|:--------:|:------:|:------:|
 | tpch_22_7n | 32 | 5000 | False | unsat | 7.27 | 95.69 |
 | tpch_22_7n | 32 | 5000 | True | unsat | 2.88 | 50.29 |
@@ -112,7 +112,7 @@
 ## Pagerank
 
 ### pagerank_zot_C16_T128_rec400000000
-| Application | Cores | Deadline | Labeling | Outcome | Verification Time | Max Memory |
+| Application | Cores | Deadline (ms) | Labeling | Outcome | Verification Time (s) | Max Memory (MB) |
 |-------|:-------:|:------:|:--------:|:--------:|:------:|:------:|
 | pagerank | 16 | 100000 | False | ERROR/TIMEOUT | None | None |
 | pagerank | 16 | 100000 | True | ERROR/TIMEOUT | None | None |
@@ -135,7 +135,7 @@
 
 
 ### pagerank_zot_C28_T128_rec400000000
-| Application | Cores | Deadline | Labeling | Outcome | Verification Time | Max Memory |
+| Application | Cores | Deadline (ms) | Labeling | Outcome | Verification Time (s) | Max Memory (MB) |
 |-------|:-------:|:------:|:--------:|:--------:|:------:|:------:|
 | pagerank | 28 | 120000 | False | sat | 2916.88 | 198.7 |
 | pagerank | 28 | 120000 | True | running | None | None |
@@ -154,7 +154,7 @@
 
 
 ### pagerank_zot_C48_T128_rec400000000
-| Application | Cores | Deadline | Labeling | Outcome | Verification Time | Max Memory |
+| Application | Cores | Deadline (ms) | Labeling | Outcome | Verification Time (s) | Max Memory (MB) |
 |-------|:-------:|:------:|:--------:|:--------:|:------:|:------:|
 | pagerank | 48 | 87000 | False | sat | 198.52 | 129.27 |
 | pagerank | 48 | 87000 | True | sat | 8.55 | 45.82 |
@@ -176,7 +176,7 @@
 
 
 ### pagerank_zot_C68_T128_rec400000000
-| Application | Cores | Deadline | Labeling | Outcome | Verification Time | Max Memory |
+| Application | Cores | Deadline (ms) | Labeling | Outcome | Verification Time (s) | Max Memory (MB) |
 |-------|:-------:|:------:|:--------:|:--------:|:------:|:------:|
 | pagerank | 68 | 63500 | False | sat | 27.45 | 103.48 |
 | pagerank | 68 | 63500 | True | sat | 23.64 | 41.12 |
@@ -195,7 +195,7 @@
 
 
 ### pagerank_zot_C100_T128_rec400000000
-| Application | Cores | Deadline | Labeling | Outcome | Verification Time | Max Memory |
+| Application | Cores | Deadline (ms) | Labeling | Outcome | Verification Time (s) | Max Memory (MB) |
 |-------|:-------:|:------:|:--------:|:--------:|:------:|:------:|
 | pagerank | 100 | 40000 | False | sat | 22.83 | 96.4 |
 | pagerank | 100 | 40000 | True | sat | 5.23 | 37.13 |
@@ -221,7 +221,7 @@
 
 
 ### kmeans_zot_C24
-| Application | Cores | Deadline | Labeling | Outcome | Verification Time | Max Memory |
+| Application | Cores | Deadline (ms) | Labeling | Outcome | Verification Time (s) | Max Memory (MB) |
 |-------|:-------:|:------:|:--------:|:--------:|:------:|:------:|
 | kmeans | 24 | 140000 | False | sat | 5652.29 | 761.28 |
 | kmeans | 24 | 140000 | True | sat | 2520.26 | 328.56 |
@@ -240,7 +240,7 @@
 
 
 ### kmeans_zot_C32
-| Application | Cores | Deadline | Labeling | Outcome | Verification Time | Max Memory |
+| Application | Cores | Deadline (ms) | Labeling | Outcome | Verification Time (s) | Max Memory (MB) |
 |-------|:-------:|:------:|:--------:|:--------:|:------:|:------:|
 | kmeans | 32 | 15000 | False | unsat | 229.54 | 177.39 |
 | kmeans | 32 | 15000 | True | unsat | 5.08 | 90.76 |
@@ -256,8 +256,4 @@
 | kmeans | 32 | 140000 | True | sat | 129.56 | 216.22 |
 | kmeans | 32 | 150000 | False | sat | 213.2 | 431.38 |
 | kmeans | 32 | 150000 | True | sat | 13.58 | 129.39 |
-
-
-
-
 
