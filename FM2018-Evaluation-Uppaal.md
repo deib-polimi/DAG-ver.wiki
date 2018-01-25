@@ -192,7 +192,7 @@
 
 
 ### kmeans_uppaal_C24
-| Application | Cores | Deadline | Labeling | Outcome | Verification Time | Max Memory |
+| Application | Cores | Deadline (ms) | Labeling | Outcome | Verification Time (s) | Max Memory (MB) |
 |-------|:-------:|:------:|:--------:|:--------:|:------:|:------:|
 | kmeans | 24 | 140000 | False | sat | 0.0 | 47.664 |
 | kmeans | 24 | 140000 | True | sat | 0.0 | 44.512 |
@@ -211,7 +211,7 @@
 
 
 ### kmeans_uppaal_C32
-| Application | Cores | Deadline | Labeling | Outcome | Verification Time | Max Memory |
+| Application | Cores | Deadline (ms) | Labeling | Outcome | Verification Time (s) | Max Memory (MB) |
 |-------|:-------:|:------:|:--------:|:--------:|:------:|:------:|
 | kmeans | 32 | 11000 | False | ERROR/TIMEOUT | None | Saturation |
 | kmeans | 32 | 12000 | False | ERROR/TIMEOUT | None | Saturation |
